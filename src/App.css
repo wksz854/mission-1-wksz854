@@ -1,0 +1,29 @@
+.page {
+  font-family: Arial, sans-serif;
+  padding: 24px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.panel {
+  border: 1px solid #ddd;
+  padding: 16px;
+  border-radius: 8px;
+  display: grid;
+  gap: 12px;
+}
+
+button {
+  width: fit-content;
+  padding: 8px 12px;
+}
+
+.hint {
+  color: #d6cdcd;
+  margin: 0;
+}
+
+.result {
+  border-top: 1px solid #eee;
+  padding-top: 12px;
+}
